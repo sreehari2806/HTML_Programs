@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px 0px;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        #parent{
+            margin: 30px 30px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: row;
+            height: auto;
+        }
+        #div1{
+            background-color: aquamarine;
+            height: 120vh;
+            width: 300px;
+            
+        }
+        h1{
+            display: inline;
+            padding: 20px 20px;
+        }
+        #d2_input{
+            float: right;
+            margin-left: 550px;
+            height: 30px;
+            width: 150px;
+            text-align: center;
+        }
+        .d1{
+            display: block;
+            padding: 30px 60px;
+            margin-top: 30px;
+        }
+        #div2{
+            padding: 40px 40px;
+            /* display: flex; */
+            /* flex-direction: row; */
+            /* justify-content: space-evenly; */
+        }
+        input{
+            /* float: right; */
+            height: 30px;
+            width: 100px;
+            /* display: inline; */
+            /* position: relative; */
+            
+            
+        }
+       
+        #d2{
+            /* /* position: absolute; */
+            height: 70px;
+            width: auto;
+            /* padding: 20px 10px; */
+            border: 1px solid yellow;
+            display: flex;
+            justify-content: space-evenly;
+
+        }
+        li{
+            display: inline;
+            /* flex-direction: row; */
+            padding: 20px 75px;
+            font-size: 20px;
+            
+
+        }
+        #insidediv2{
+            /* display: flex; */
+            height: auto;
+            width: 1000px;
+            position: absolute;
+            border: 1px solid red;
+            margin: 20px 20px;
+        }
+        .smallbox{
+            height: 200px;
+            width: 200px;
+            border: 1px solid green;
+            position: relative;
+            margin: 10px 10px;
+            padding: 5px 5px;
+        }
+        #parent_small_box{
+            display: flex;
+            /* flex-direction: row; */
+            flex-flow: row wrap;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+    <div id="div1">
+        <li class="d1">🏠Dashboard</li>
+        <li class="d1">📝Tasks</li>
+        <li class="d1">📅Calender</li>
+        <li class="d1">⚙Settings</li>
+    </div>
+    <div id="div2">
+        <h1>Project Dashboard</h1>
+        <input type="search" placeholder="search🔎" id="d2_input">
+        <div id="insidediv2">
+            <div id="d2">
+                <li>All</li>
+                <li>Ongoing</li>
+                <li>Completed</li>
+                <li>Sort By : <input type="date"></li>
+            </div>
+            
+            <div id="parent_small_box">
+            <div class="smallbox">
+                <h3>📁Project 1</h3>
+                <p>About that project.....</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 2</h3>
+                <p>About that project..........</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 3</h3>
+                <p>About that project........</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 4</h3>
+                <p>About that project.....</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 5</h3>
+                <p>About that project..........</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 6</h3>
+                <p>About that project........</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 7</h3>
+                <p>About that project.....</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 8</h3>
+                <p>About that project..........</p>
+            </div>
+            <div class="smallbox">
+                <h3>📁Project 9</h3>
+                <p>About that project........</p>
+            </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

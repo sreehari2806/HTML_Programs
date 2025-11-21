@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+
+    ul {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 60px;
+        background-color: brown;
+        padding: 0 20px;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+    }
+
+    li {
+        color: white;
+        list-style: none;
+        margin-left: 20px;
+        font-family: sans-serif;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .logo {
+        flex-grow: 1;
+        font-weight: bold;
+        margin-right: auto;
+    }
+    .logos{
+        padding: 19px;
+    }
+    .block2{
+        background-color: brown;
+        height: 625px;
+        margin-top: 60px;
+    }
+    .b1{
+        padding: 30px 50px;
+        background-color: brown;
+    }
+    .b1 h2:first-of-type{
+        color: yellow;
+        font-style :oblique;
+        margin-left: 1px;
+        margin-bottom: 35px;
+        margin-top: 35px;
+        
+    }
+    .b1 h2:nth-of-type(2){ 
+        color: white;
+        font-style: oblique;
+        margin-left: 1px;
+        margin-bottom: 20px;
+        line-height: 1.8;
+    }
+    .b1 h5{
+        color: white;
+        line-height: 1.4;
+    }
+    .btn{
+        margin-top: 50px;
+        cursor: pointer;
+        border: 1px solid black;
+        font-weight: bold;
+        border-radius: 10px;
+        margin-right: 15px;
+        padding: 10px 20px;
+    }
+    .btn-yellow{
+        background-color: yellow;
+    }
+    .btn-green{
+        background-color: grey;
+    }
+    .b2{
+        flex: 1;
+        max-width: 500px;
+        height: auto;
+        margin-left: 1000px;
+        top: 0;
+        right: 0;
+        position: absolute;
+        
+    }
+    
+    .b31{
+        width: 70%;
+        margin: 100px auto;  
+        text-align: left;    
+        padding-left: 100px; 
+        
+    }
+    .b31 h2{
+        margin-left: 300px;
+        margin-top: 100px;
+    }
+    .b31 h4{
+        margin-left: 300px;
+        margin-top: 25px;
+        color: rgb(40, 39, 39);
+    }
+    .b4{
+        
+        max-width: 390px;
+        margin-left: -300px;
+        margin-right: 20px;
+        margin-bottom: 0px;
+        margin-top: -200px;
+    }
+    .b5{
+        max-width: 45px;
+        margin-left: 180px;
+        /*margin-top: 100px;*/
+        margin-bottom: 125px;
+        cursor: pointer;
+    }
+    .b51{
+        max-width: 45px;
+        margin-bottom: 125px;
+        cursor: pointer;
+    }
+    .b52{
+        max-width: 45px;
+        margin-bottom: 125px;
+        cursor: pointer;
+    }
+    .b6{
+        text-align: center;
+        background-color: rgb(153, 113, 113);
+        color: white;
+        height: 1000px;
+    }
+    .b6 h1{
+        line-height: 4.5;
+        cursor: pointer;
+    }
+    .b61{
+        max-width: 275px;
+        margin-right: 999px;
+    }
+    .b6 h5{
+        margin-right: 999px;
+    }
+    .b62{
+        max-width: 230px;
+        /*margin-top: -999px;*/
+        transform: translateY(-310px);
+    }
+    .b63{
+        display: flex;
+        justify-content: center; /* Horizontally centers children */
+        align-items: center;
+        margin-left: 500px;
+    }
+    
+</style>
+
+<body>
+    <ul>
+        <li class="logo"><h2>&#9749 coffee corner</h2></li>
+        <li class="logos">Home</li>
+        <li class="logos">About</li>
+        <li class="logos">Menu</li>
+        <li class="logos">Blog</li>
+        <li class="logos">Contact</li>
+    </ul>
+
+    <div class="block2">
+
+        <div class="b1">
+
+            <h2>Best Coffee</h2>
+            <h2>Make your day great with our <br> special coffee!</h2>
+            <h5>Welcome to our coffee<br>paradise where every bean<br>tells a story and every cup<br>sparks joy.</h5>
+            <button class="btn btn-yellow">Order Now</button>
+            <button class="btn btn-green">Contact Us</button>
+        </div>
+        <img class="b2" src="coffee.png" alt="Coffee Image">
+    </div>
+    <div class="b3">
+        <div class="b31">
+            <h2>About Us</h2>
+            <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus assumenda perferendis<br> architecto animi consequuntur quidem sint atque ut non quis nam, <br>harum voluptatem ducimus veniam minima tenetur similique, beatae unde.</h4>
+            <img class="b4" src="couple.png" alt="Couples">
+            <img class="b5" src="fb.png" alt="facebook">
+            <img class="b51" src="fb.png" alt="facebook">
+            <img class="b52" src="fb.png" alt="facebook">
+        </div>
+    </div>
+    <div class="b6">
+        <h1>OUR MENU</h1>
+        <img class="b61" src="burger.png" alt="Burger">
+        <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Accusamus assumenda perferendis<br> architecto animi consequuntur quidem<br>sint atque ut non quis nam.</h5>
+        <img class="b62" src="pizza.png" alt="Pizza">
+        <h5 class="b63">Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Accusamus assumenda perferendis<br> architecto animi consequuntur quidem<br>sint atque ut non quis nam.</h5>
+    </div>
+</body>
+</html>

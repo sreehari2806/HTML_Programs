@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flexbox Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+    }
+
+    #dev {
+      background-color: black;
+      height: 85px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      color: white;
+    }
+
+    #dev h3 {
+      color: white;
+      font-size: 20px;
+    }
+
+    ul {
+      list-style: none;
+      display: flex;
+      gap: 50px;
+    }
+
+    li {
+      font-size: 15px;
+      color: white;
+    }
+
+    .container {
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .container h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .container p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background-color: orange;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    .parent {
+      display: flex;
+      gap: 40px;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+    }
+
+    .child1, .child2, .child3 {
+      width: 250px;
+      height: 250px;
+    }
+
+    .child1 {
+      background-color: orange;
+    }
+
+    .child2 {
+      background-color: green;
+    }
+
+    .child3 {
+      background-color: yellow;
+    }
+
+    .card {
+      margin-top: 10px;
+    }
+
+    .card h2 {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    .footer {
+      text-align: center;
+      margin: 40px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="dev">
+    <h3>LOGO</h3>
+    <ul>
+      <li>Home</li>
+      <li>About</li>
+      <li>Service</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <h1>Flexbox Layout</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque quae neque esse sint repellendus sit suscipit! Deleniti neque sapiente, laborum aut voluptas blanditiis doloremque eum illum expedita laudantium placeat natus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero sequi, labore ipsa unde facilis maiores quia maxime quaerat saepe impedit assumenda. Excepturi libero autem officiis dolores ratione consequuntur recusandae debitis?</p>
+    <button class="btn">Learn More</button>
+
+    <div class="parent">
+      <div class="card">
+        <div class="child1"></div>
+        <h2>Heading</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      </div>
+      <div class="card">
+        <div class="child2"></div>
+        <h2>Heading</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      </div>
+      <div class="card">
+        <div class="child3"></div>
+        <h2>Heading</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button class="btn">Sign Up</button>
+    </div>
+  </div>
+
+</body>
+</html>
